@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bgSafety" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0A2540"/>
+      <stop offset="1" stop-color="#0369A1"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bgSafety)"/>
+  <!-- Lifebuoy SOLAS -->
+  <circle cx="400" cy="235" r="128" stroke="#F97316" stroke-width="46"/>
+  <circle cx="400" cy="235" r="128" stroke="#FFFFFF" stroke-width="46" stroke-dasharray="36 165"/>
+  <circle cx="400" cy="235" r="153" stroke="#E2E8F0" stroke-width="3" stroke-dasharray="10 8"/>
+  <!-- Anchor emblem inside -->
+  <line x1="400" y1="178" x2="400" y2="282" stroke="#FBBF24" stroke-width="8" stroke-linecap="round"/>
+  <line x1="372" y1="204" x2="428" y2="204" stroke="#FBBF24" stroke-width="7" stroke-linecap="round"/>
+  <path d="M362 256 Q400 302 438 256" stroke="#FBBF24" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <circle cx="400" cy="168" r="10" stroke="#FBBF24" stroke-width="6"/>
+  <text x="40" y="468" fill="#FEF3C7" font-family="sans-serif" font-size="18" font-weight="700" letter-spacing="1.5">DIKLAT KESELAMATAN BAHARI &amp; SERTIFIKASI STCW IMO</text>
+</svg>

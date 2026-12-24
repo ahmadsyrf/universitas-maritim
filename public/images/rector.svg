@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440" fill="none">
+  <rect width="400" height="440" rx="24" fill="#0A2540"/>
+  <circle cx="200" cy="155" r="110" fill="#0284C7" fill-opacity="0.18"/>
+  <!-- Maritime Officer Cap & Uniform Silhouette -->
+  <circle cx="200" cy="152" r="52" fill="#FDE68A"/>
+  <path d="M142 130 L258 130 L248 96 L152 96 Z" fill="#FFFFFF"/>
+  <rect x="145" y="124" width="110" height="12" rx="4" fill="#0F172A"/>
+  <circle cx="200" cy="111" r="8" fill="#F59E0B"/>
+  <!-- Navy Admiral / Rector Uniform -->
+  <path d="M88 390 C95 280 142 242 200 242 C258 242 305 280 312 390 Z" fill="#0F172A" stroke="#334155" stroke-width="2"/>
+  <!-- Epaulettes -->
+  <rect x="115" y="252" width="38" height="14" rx="4" fill="#F59E0B"/>
+  <rect x="247" y="252" width="38" height="14" rx="4" fill="#F59E0B"/>
+  <!-- Shirt & Tie -->
+  <polygon points="178,244 222,244 200,320" fill="#FFFFFF"/>
+  <polygon points="195,254 205,254 208,314 200,326 192,314" fill="#0284C7"/>
+  <rect x="36" y="378" width="328" height="40" rx="10" fill="#001D31"/>
+  <text x="200" y="403" text-anchor="middle" fill="#F8FAFC" font-family="sans-serif" font-size="13" font-weight="700">PROF. DR. IR. H. SAMUDRA WIJAYA, M.MAR.E.</text>
+</svg>

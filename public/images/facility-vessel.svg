@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#082F49"/>
+  <rect y="350" width="800" height="150" fill="#0A2540"/>
+  <path d="M130 315 L670 315 L625 375 L175 375 Z" fill="#0284C7"/>
+  <rect x="250" y="235" width="260" height="80" rx="8" fill="#FFFFFF"/>
+  <rect x="300" y="185" width="160" height="52" rx="6" fill="#E2E8F0"/>
+  <line x1="380" y1="120" x2="380" y2="185" stroke="#F59E0B" stroke-width="6"/>
+  <text x="54" y="468" fill="#E0F2FE" font-family="sans-serif" font-size="18" font-weight="700">ARMADA UTAMA: KAPAL LATIH KN NUSANTARA JAYA (52 METER)</text>
+</svg>

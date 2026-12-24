@@ -1,0 +1,605 @@
+﻿<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Universitas Maritim Nusantara (UNIMAR) - Beranda</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "error": "#ba1a1a",
+            "tertiary-fixed": "#ffddb8",
+            "primary-container": "#0a2540",
+            "surface-container-lowest": "#ffffff",
+            "on-tertiary": "#ffffff",
+            "inverse-on-surface": "#eff1f3",
+            "outline": "#74777e",
+            "tertiary-fixed-dim": "#ffb95f",
+            "surface-container-high": "#e6e8ea",
+            "tertiary-container": "#361f00",
+            "secondary": "#006398",
+            "secondary-container": "#5bb8fe",
+            "secondary-fixed-dim": "#93ccff",
+            "primary-fixed-dim": "#b0c8eb",
+            "surface-variant": "#e0e3e5",
+            "surface": "#f7f9fb",
+            "surface-bright": "#f7f9fb",
+            "primary-fixed": "#d2e4ff",
+            "surface-container": "#eceef0",
+            "on-secondary-container": "#00476e",
+            "secondary-fixed": "#cce5ff",
+            "surface-dim": "#d8dadc",
+            "on-error-container": "#93000a",
+            "on-secondary": "#ffffff",
+            "inverse-primary": "#b0c8eb",
+            "on-surface-variant": "#43474d",
+            "on-surface": "#191c1e",
+            "primary": "#000f22",
+            "on-primary": "#ffffff",
+            "surface-container-low": "#f2f4f6",
+            "on-tertiary-container": "#c27c00",
+            "on-primary-fixed-variant": "#314865",
+            "on-secondary-fixed": "#001d31",
+            "on-background": "#191c1e",
+            "surface-tint": "#49607e",
+            "on-error": "#ffffff",
+            "error-container": "#ffdad6",
+            "on-tertiary-fixed-variant": "#653e00",
+            "background": "#f7f9fb",
+            "on-primary-fixed": "#001c37",
+            "on-primary-container": "#768dad",
+            "inverse-surface": "#2d3133",
+            "surface-container-highest": "#e0e3e5",
+            "tertiary": "#190c00",
+            "on-secondary-fixed-variant": "#004b73",
+            "outline-variant": "#c4c6ce",
+            "on-tertiary-fixed": "#2a1700"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "space-xs": "0.25rem",
+            "gutter": "1.5rem",
+            "margin": "2rem",
+            "space-xl": "2.5rem",
+            "space-lg": "1.5rem",
+            "space-sm": "0.5rem"
+          },
+          "fontFamily": {
+            "label-sm": ["Inter"],
+            "body-md": ["Inter"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "label-md": ["Inter"],
+            "title-md": ["Inter"],
+            "display-lg": ["Plus Jakarta Sans"],
+            "display-lg-mobile": ["Plus Jakarta Sans"],
+            "title-lg": ["Plus Jakarta Sans"],
+            "headline-md": ["Plus Jakarta Sans"],
+            "body-lg": ["Inter"],
+            "label-lg": ["Inter"],
+            "body-sm": ["Inter"],
+            "headline-lg-mobile": ["Plus Jakarta Sans"],
+            "headline-lg": ["Plus Jakarta Sans"]
+          },
+          "fontSize": {
+            "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "600" }],
+            "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "headline-sm": ["22px", { "lineHeight": "30px", "fontWeight": "600" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "display-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "title-lg": ["18px", { "lineHeight": "26px", "fontWeight": "600" }],
+            "headline-md": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+            "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "headline-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.015em", "fontWeight": "700" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md text-body-md antialiased selection:bg-secondary-fixed selection:text-on-secondary-fixed">
+<!-- 1. Compact Mobile Navbar -->
+<header class="sticky top-0 z-50 w-full bg-surface-container-lowest shadow-sm">
+<div class="px-4 h-16 flex items-center justify-between">
+<a class="flex items-center gap-2.5" href="#beranda">
+<div class="w-9 h-9 rounded-lg bg-primary-container flex items-center justify-center text-tertiary-fixed-dim">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">anchor</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-primary font-extrabold tracking-tight leading-none">UNIMAR</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant leading-none mt-0.5">Universitas Maritim</span>
+</div>
+</a>
+<button aria-label="Buka Menu" class="w-11 h-11 flex items-center justify-center rounded-lg text-primary hover:bg-surface-container-low active:scale-95 transition-all duration-200" id="menu-toggle">
+<span class="material-symbols-outlined text-[24px]">menu</span>
+</button>
+</div>
+<!-- Mobile Navigation Drawer -->
+<nav class="hidden bg-surface-container-lowest px-4 pb-4 pt-2 shadow-md" id="mobile-menu">
+<div class="flex flex-col gap-1">
+<a class="px-3 py-2.5 rounded-lg bg-secondary-fixed/40 text-secondary font-label-lg text-label-lg" href="#beranda">Beranda</a>
+<a class="px-3 py-2.5 rounded-lg text-on-surface-variant hover:text-secondary hover:bg-surface-container-low font-label-lg text-label-lg transition-colors" href="#profil">Profil</a>
+<a class="px-3 py-2.5 rounded-lg text-on-surface-variant hover:text-secondary hover:bg-surface-container-low font-label-lg text-label-lg transition-colors" href="#program-studi">Program Studi</a>
+<a class="px-3 py-2.5 rounded-lg text-on-surface-variant hover:text-secondary hover:bg-surface-container-low font-label-lg text-label-lg transition-colors" href="#pelatihan-bahari">Pelatihan Bahari</a>
+<a class="px-3 py-2.5 rounded-lg text-on-surface-variant hover:text-secondary hover:bg-surface-container-low font-label-lg text-label-lg transition-colors" href="#berita">Berita</a>
+<a class="px-3 py-2.5 rounded-lg text-on-surface-variant hover:text-secondary hover:bg-surface-container-low font-label-lg text-label-lg transition-colors" href="#fasilitas">Fasilitas</a>
+<div class="pt-2 mt-1 border-t border-outline-variant/40">
+<a class="w-full h-11 flex items-center justify-center rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg active:scale-95 transition-all" href="#portal-admin">Portal Admin</a>
+</div>
+</div>
+</nav>
+</header>
+<!-- 2. Urgent Announcement Ticker Bar -->
+<div class="bg-primary-container text-on-primary px-4 py-2.5">
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-tertiary-fixed-dim text-[18px] shrink-0 mt-0.5" style="font-variation-settings: 'FILL' 1;">campaign</span>
+<p class="font-label-md text-label-md leading-snug">
+<span class="text-tertiary-fixed-dim">Pengumuman Penting:</span> Pendaftaran Pelayaran Praktik Semester Genap KN Nusantara Jaya telah dibuka
+      </p>
+</div>
+</div>
+<main>
+<!-- 3. Hero Section -->
+<section class="px-4 pt-6 pb-8 bg-surface-container-lowest" id="beranda">
+<div class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-tertiary-fixed/50 text-on-tertiary-fixed-variant font-label-sm text-label-sm mb-4">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span>Terakreditasi Unggul &amp; Standar Internasional IMO</span>
+</div>
+<h1 class="font-display-lg-mobile text-display-lg-mobile text-primary mb-3">
+        Mencetak Pemimpin &amp; Inovator Kemaritiman Nusantara
+      </h1>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">
+        Pendidikan tinggi vokasi dan akademik maritim berstandar internasional dengan armada kapal latih modern dan kurikulum berbasis industri pelayaran global.
+      </p>
+<div class="flex flex-col gap-3 mb-7">
+<a class="w-full min-h-[44px] px-5 py-3 rounded-lg bg-tertiary-fixed-dim text-primary font-label-lg text-label-lg flex items-center justify-center gap-2 shadow-sm active:scale-95 transition-all" href="#pelatihan-bahari">
+<span>Jadwal Kapal Latih &amp; Pelatihan</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+<a class="w-full min-h-[44px] px-5 py-3 rounded-lg border border-primary-container text-primary-container font-label-lg text-label-lg flex items-center justify-center gap-2 hover:bg-surface-container-low active:scale-95 transition-all" href="#program-studi">
+<span>Jelajahi Program Studi</span>
+</a>
+</div>
+<!-- Hero Image Card featuring KN Nusantara Jaya -->
+<div class="relative rounded-xl overflow-hidden border border-outline-variant/50 shadow-sm bg-primary-container">
+<img class="w-full h-56 object-cover" data-alt="A modern white and deep navy maritime training ship named KN Nusantara Jaya sailing smoothly across calm deep blue Indonesian ocean waters under a bright, clear morning sky. Crisp white superstructure, navigational radar mast, and warm golden sunlight reflecting off the ocean surface. High-contrast corporate maritime photography aesthetic with clean composition." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNtYENx9KvEH_dBhGzK2xfTbQn7FiLsKvTeKKk9YI_asbceF6jg-PrrAoPfsCS1IIXXZ2q0UXi7cv0IPGzNKLbTtpw3DlAVadYcU-_wcZsf97MqIb8JdIG9Qd3cvpqQJkejEd2t4BA1IqRhuuiD7H62D59X21JYzY5pbr3toKCQyinkBC0fasb9S3OoyrFmCCxougNUuzwrC9jsAUa46xCrgRS49SyG83FAOb99iQiqJirGqbkhqFkJdVdA35bh4g"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/30 to-transparent"></div>
+<div class="absolute bottom-0 left-0 right-0 p-4 text-on-primary">
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary text-on-secondary font-label-sm text-label-sm mb-2">
+<span class="w-2 h-2 rounded-full bg-tertiary-fixed-dim animate-pulse"></span>
+<span>Siap Berlayar</span>
+</div>
+<p class="font-title-md text-title-md text-on-primary">Armada Utama UNIMAR: KN Nusantara Jaya</p>
+</div>
+</div>
+</section>
+<!-- 4. Quick Stats 2x2 Grid -->
+<section class="px-4 py-6 bg-surface">
+<div class="grid grid-cols-2 gap-3">
+<div class="bg-surface-container-lowest p-4 rounded-xl border border-outline-variant/50">
+<div class="w-8 h-8 rounded-lg bg-secondary-fixed/50 text-secondary flex items-center justify-center mb-2.5">
+<span class="material-symbols-outlined text-[20px]">school</span>
+</div>
+<p class="font-headline-md text-headline-md text-primary">5+</p>
+<p class="font-label-md text-label-md text-on-surface-variant mt-0.5">Program Studi Unggulan</p>
+</div>
+<div class="bg-surface-container-lowest p-4 rounded-xl border border-outline-variant/50">
+<div class="w-8 h-8 rounded-lg bg-tertiary-fixed/60 text-on-tertiary-fixed-variant flex items-center justify-center mb-2.5">
+<span class="material-symbols-outlined text-[20px]">directions_boat</span>
+</div>
+<p class="font-headline-md text-headline-md text-primary">2</p>
+<p class="font-label-md text-label-md text-on-surface-variant mt-0.5">Armada Kapal Latih</p>
+</div>
+<div class="bg-surface-container-lowest p-4 rounded-xl border border-outline-variant/50">
+<div class="w-8 h-8 rounded-lg bg-secondary-fixed/50 text-secondary flex items-center justify-center mb-2.5">
+<span class="material-symbols-outlined text-[20px]">sailing</span>
+</div>
+<p class="font-headline-md text-headline-md text-primary">48+</p>
+<p class="font-label-md text-label-md text-on-surface-variant mt-0.5">Pelatihan Bahari/Tahun</p>
+</div>
+<div class="bg-surface-container-lowest p-4 rounded-xl border border-outline-variant/50">
+<div class="w-8 h-8 rounded-lg bg-tertiary-fixed/60 text-on-tertiary-fixed-variant flex items-center justify-center mb-2.5">
+<span class="material-symbols-outlined text-[20px]">work</span>
+</div>
+<p class="font-headline-md text-headline-md text-primary">94%</p>
+<p class="font-label-md text-label-md text-on-surface-variant mt-0.5">Serapan Lulusan</p>
+</div>
+</div>
+</section>
+<!-- 5. Sambutan Rektor & Visi-Misi Card -->
+<section class="px-4 py-6 bg-surface" id="profil">
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant/50 p-5 mb-5">
+<div class="flex items-center gap-3.5 mb-4">
+<img class="w-16 h-16 rounded-full object-cover border-2 border-secondary-fixed shrink-0" data-alt="Portrait of a distinguished Indonesian maritime university rector, Prof. Dr. Ir. H. Samudra Wijaya, wearing a crisp dark navy academic uniform with subtle gold insignia, standing in a bright modern university office with soft natural daylight. Authoritative, warm, and professional corporate portrait." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4XWeuJcRplrW0eWY1HGR-T6o3QzFR5_VWX8qWBcP-KcLtMvTxM0eLBwMF9_ZE0_poOSysndjeLku67xZCan69J4bfPuHH3C7mLs3ohwbfL_jYo_WKn1Kai7ZLEOSjXsQEoesLRaJy8M5eYhux-gHbPG4XK0oIKU2SllnyMuHfkDA5xggEPE1KjVoytYrVQoE5xHpa-_Qmr_EznGV8mcUr6j_f3kZ2YlOBDlrH4xTuvqnEu0HliZHu8qC57vYBQGA"/>
+<div>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Sambutan Rektor</span>
+<h2 class="font-title-md text-title-md text-primary mt-0.5">Prof. Dr. Ir. H. Samudra Wijaya, M.Mar.E.</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Rektor Universitas Maritim Nusantara</p>
+</div>
+</div>
+<blockquote class="font-body-md text-body-md text-on-surface-variant italic border-l-2 border-tertiary-fixed-dim pl-3.5 py-0.5">
+          "UNIMAR berkomitmen mencetak perwira pelayaran dan ahli kemaritiman yang tidak hanya tangguh di lautan, tetapi juga unggul dalam inovasi teknologi maritim berkelanjutan."
+        </blockquote>
+</div>
+<!-- Tiga Pilar Keunggulan Maritim UNIMAR -->
+<div class="mb-2">
+<h3 class="font-title-lg text-title-lg text-primary mb-3">Tiga Pilar Keunggulan Maritim UNIMAR</h3>
+<div class="flex flex-col gap-3">
+<div class="bg-surface-container-lowest p-4 rounded-xl border border-outline-variant/50 flex items-start gap-3">
+<div class="w-10 h-10 rounded-lg bg-primary-container text-tertiary-fixed-dim flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">explore</span>
+</div>
+<div>
+<h4 class="font-title-md text-title-md text-primary">Pendidikan Kepelautan Modern</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Kurikulum terintegrasi standar STCW &amp; IMO dengan simulator navigasi terkini.</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-4 rounded-xl border border-outline-variant/50 flex items-start gap-3">
+<div class="w-10 h-10 rounded-lg bg-secondary text-on-secondary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">biotech</span>
+</div>
+<div>
+<h4 class="font-title-md text-title-md text-primary">Riset Kelautan Tropis</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Pusat penelitian oseanografi, energi laut, dan teknologi perkapalan ramah lingkungan.</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-4 rounded-xl border border-outline-variant/50 flex items-start gap-3">
+<div class="w-10 h-10 rounded-lg bg-tertiary-fixed-dim text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[20px]">public</span>
+</div>
+<div>
+<h4 class="font-title-md text-title-md text-primary">Kemitraan Pelayaran Global</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Jaringan penempatan taruna dan lulusan di perusahaan pelayaran nasional &amp; internasional.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. Pelatihan Bahari & Jadwal Kapal Latih -->
+<section class="px-4 py-7 bg-surface-container-lowest" id="pelatihan-bahari">
+<div class="mb-4">
+<span class="font-label-sm text-label-sm text-secondary">AGENDA &amp; SERTIFIKASI</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-primary mt-1">Pelatihan Bahari &amp; Jadwal Kapal Latih</h2>
+</div>
+<!-- Horizontal Scrollable Filter Pills -->
+<div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-3 mb-4">
+<button class="filter-pill shrink-0 px-4 py-2 rounded-full bg-primary-container text-on-primary font-label-md text-label-md transition-all" data-filter="all">Semua</button>
+<button class="filter-pill shrink-0 px-4 py-2 rounded-full bg-surface-container-low text-on-surface-variant font-label-md text-label-md hover:bg-surface-container transition-all" data-filter="pelatihan">Pelatihan Bahari</button>
+<button class="filter-pill shrink-0 px-4 py-2 rounded-full bg-surface-container-low text-on-surface-variant font-label-md text-label-md hover:bg-surface-container transition-all" data-filter="jadwal">Jadwal Kapal Latih</button>
+<button class="filter-pill shrink-0 px-4 py-2 rounded-full bg-surface-container-low text-on-surface-variant font-label-md text-label-md hover:bg-surface-container transition-all" data-filter="sertifikasi">Sertifikasi Pelaut</button>
+</div>
+<!-- Highlighted Info Armada Strip -->
+<div class="p-3.5 rounded-xl bg-secondary-fixed/40 border border-secondary/20 mb-5 flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary text-[22px] shrink-0 mt-0.5" style="font-variation-settings: 'FILL' 1;">radar</span>
+<div>
+<p class="font-label-md text-label-md text-on-secondary-fixed">Info Armada Kapal Latih Aktif</p>
+<p class="font-body-sm text-body-sm text-on-secondary-fixed-variant mt-0.5">
+            KN Nusantara Jaya â€” Kapasitas 60 Taruna, Rute Aktif: Alur Laut Kepulauan Indonesia II
+          </p>
+</div>
+</div>
+<!-- Stacked Course Cards -->
+<div class="flex flex-col gap-4">
+<!-- Card 1 -->
+<article class="course-card bg-surface p-4 rounded-xl border border-outline-variant/60" data-category="jadwal">
+<div class="flex items-center justify-between gap-2 mb-2.5">
+<span class="px-2.5 py-1 rounded-full bg-secondary text-on-secondary font-label-sm text-label-sm">Akan Berlayar</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">12 â€“ 26 Mei 2025</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary mb-2">Pelayaran Praktik Navigasi &amp; Olah Gerak Kapal</h3>
+<div class="flex flex-col gap-1.5 text-on-surface-variant font-body-sm text-body-sm mb-3.5">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-secondary">directions_boat</span>
+<span>KN Nusantara Jaya</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-secondary">route</span>
+<span>Surabaya â€“ Makassar â€“ Balikpapan</span>
+</div>
+</div>
+<div class="mb-3.5">
+<div class="flex justify-between font-label-sm text-label-sm mb-1">
+<span class="text-on-surface-variant">Kuota Tersedia</span>
+<span class="text-primary">8 dari 40 Kursi</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-high overflow-hidden">
+<div class="h-full bg-secondary rounded-full" style="width: 80%;"></div>
+</div>
+</div>
+<a class="inline-flex items-center gap-1 font-label-lg text-label-lg text-secondary hover:underline" href="#detail-pelayaran">
+<span>Lihat Detail</span>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</a>
+</article>
+<!-- Card 2 -->
+<article class="course-card bg-surface p-4 rounded-xl border border-outline-variant/60" data-category="sertifikasi">
+<div class="flex items-center justify-between gap-2 mb-2.5">
+<span class="px-2.5 py-1 rounded-full bg-tertiary-fixed-dim text-primary font-label-sm text-label-sm">Pendaftaran Dibuka</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">2 â€“ 6 Juni 2025</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary mb-2">Basic Safety Training (BST) &amp; Survival Craft</h3>
+<div class="flex flex-col gap-1.5 text-on-surface-variant font-body-sm text-body-sm mb-3.5">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-secondary">location_on</span>
+<span>Dermaga Pendidikan Terpadu UNIMAR</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-secondary">verified_user</span>
+<span>Sertifikasi STCW Internasional</span>
+</div>
+</div>
+<div class="mb-3.5">
+<div class="flex justify-between font-label-sm text-label-sm mb-1">
+<span class="text-on-surface-variant">Kuota Tersedia</span>
+<span class="text-primary">14 dari 30 Kursi</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-high overflow-hidden">
+<div class="h-full bg-tertiary-fixed-dim rounded-full" style="width: 53%;"></div>
+</div>
+</div>
+<a class="inline-flex items-center gap-1 font-label-lg text-label-lg text-secondary hover:underline" href="#detail-bst">
+<span>Lihat Detail</span>
+<span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</a>
+</article>
+</div>
+</section>
+<!-- 7. Program Studi Unggulan -->
+<section class="px-4 py-7 bg-surface" id="program-studi">
+<div class="mb-4">
+<span class="font-label-sm text-label-sm text-secondary">AKADEMIK &amp; VOKASI</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-primary mt-1">Program Studi Unggulan</h2>
+</div>
+<div class="flex flex-col gap-3">
+<!-- Prodi 1 -->
+<div class="bg-surface-container-lowest p-4 rounded-xl border border-outline-variant/50">
+<div class="flex items-center justify-between gap-2 mb-2">
+<span class="px-2.5 py-0.5 rounded-lg bg-tertiary-fixed/60 text-on-tertiary-fixed-variant font-label-sm text-label-sm">Akreditasi Unggul</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Diploma III</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary">D3 Nautika</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 mb-3">Membentuk perwira deck kapal niaga dengan keahlian navigasi dan manajemen pelayaran.</p>
+<a class="inline-flex items-center gap-1 font-label-md text-label-md text-secondary" href="#kurikulum-nautika">
+<span>Kurikulum</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+<!-- Prodi 2 -->
+<div class="bg-surface-container-lowest p-4 rounded-xl border border-outline-variant/50">
+<div class="flex items-center justify-between gap-2 mb-2">
+<span class="px-2.5 py-0.5 rounded-lg bg-tertiary-fixed/60 text-on-tertiary-fixed-variant font-label-sm text-label-sm">Akreditasi Unggul</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Diploma III</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary">D3 Teknika Permesinan Kapal</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 mb-3">Keahlian operasi, perawatan, dan sistem propulsi mesin kapal modern.</p>
+<a class="inline-flex items-center gap-1 font-label-md text-label-md text-secondary" href="#kurikulum-teknika">
+<span>Kurikulum</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+<!-- Prodi 3 -->
+<div class="bg-surface-container-lowest p-4 rounded-xl border border-outline-variant/50">
+<div class="flex items-center justify-between gap-2 mb-2">
+<span class="px-2.5 py-0.5 rounded-lg bg-secondary-fixed/60 text-on-secondary-fixed-variant font-label-sm text-label-sm">Akreditasi Baik Sekali</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Sarjana (S1)</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary">S1 Teknik Perkapalan</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 mb-3">Perancangan arsitektur kapal, hidrodinamika, dan teknologi galangan kapal.</p>
+<a class="inline-flex items-center gap-1 font-label-md text-label-md text-secondary" href="#kurikulum-perkapalan">
+<span>Kurikulum</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+<!-- Prodi 4 -->
+<div class="bg-surface-container-lowest p-4 rounded-xl border border-outline-variant/50">
+<div class="flex items-center justify-between gap-2 mb-2">
+<span class="px-2.5 py-0.5 rounded-lg bg-secondary-fixed/60 text-on-secondary-fixed-variant font-label-sm text-label-sm">Akreditasi Baik Sekali</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Sarjana (S1)</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary">S1 Manajemen Pelabuhan &amp; Logistik Maritim</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 mb-3">Tata kelola kepelabuhanan, rantai pasok laut, dan bisnis ekspor-impor maritim.</p>
+<a class="inline-flex items-center gap-1 font-label-md text-label-md text-secondary" href="#kurikulum-logistik">
+<span>Kurikulum</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+<!-- 8. Berita Kampus & Pengumuman Resmi -->
+<section class="px-4 py-7 bg-surface-container-lowest" id="berita">
+<div class="mb-4">
+<span class="font-label-sm text-label-sm text-secondary">INFORMASI TERKINI</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-primary mt-1">Berita Kampus &amp; Pengumuman Resmi</h2>
+</div>
+<!-- Stacked News Cards -->
+<div class="flex flex-col gap-3 mb-6">
+<article class="flex gap-3 p-3 rounded-xl bg-surface border border-outline-variant/50">
+<img class="w-20 h-20 rounded-lg object-cover shrink-0" data-alt="Indonesian maritime cadets in crisp white uniforms collaborating with an instructor inside a bright, modern naval engineering laboratory. Clean light-mode institutional photography with deep navy and ocean blue accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKp5wDh9hhK6NKCk4ryqIaWFvJ_EIrzwacBZB-HgImHwN5GhVkthraWpr6JEiSzO__oLSrr07aXe1way3Hef_ExpMzLYTE5pK1sjRJXNv_H-vEjMuq1J1d8HrXzOpfrDq13X0t7arCaIumfufP2CRPk8BaqmSKhPn4rijeFtKefVL41TeLkzPw7TUXFCp8l_H-Tgz36WEWIi6xaPSBI_q4hBRNEQ4N0P7_vEEK8Vkqqzv8NQbEzJXge6r_sZDf95M"/>
+<div class="flex flex-col justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">18 April 2025</span>
+<h3 class="font-title-md text-title-md text-primary leading-snug mt-0.5 line-clamp-2">UNIMAR Resmikan Kolaborasi Riset Kapal Listrik bersama Industri Galangan Nasional</h3>
+</div>
+</div>
+</article>
+<article class="flex gap-3 p-3 rounded-xl bg-surface border border-outline-variant/50">
+<img class="w-20 h-20 rounded-lg object-cover shrink-0" data-alt="A group of proud maritime university graduates in white officer uniforms throwing their caps into the air at a sunny coastal campus plaza overlooking the ocean. Crisp, bright, celebratory corporate photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPkTlHoZdYrF8z4ghE-dnvQow0EB-Yvs9YSsaZLGsulJMrgZKIGHrByQZ1wgUL4WXSqCZfROWbuyoBPx68rXqaV03ZlBKtOSZ5YKpMc1nla0014IjtendUIMrqd2yCdwwJHisebWrtx6JP2YoESwati_UVQrApGd7Od261ALS5DPgxImjEpj2E8dV1JvDPuP2iF2xnnMa6lRwno63tlAAK_-6pFD7kJAXdzwPSGekNEsWyXT8itW5kEONnFfSWG3s"/>
+<div class="flex flex-col justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">10 April 2025</span>
+<h3 class="font-title-md text-title-md text-primary leading-snug mt-0.5 line-clamp-2">Wisuda Perwira Pelayaran Niaga Angkatan ke-24: 94% Lulusan Langsung Terserap</h3>
+</div>
+</div>
+</article>
+</div>
+<!-- Official Announcements -->
+<h3 class="font-title-lg text-title-lg text-primary mb-3">Pengumuman Resmi</h3>
+<div class="flex flex-col gap-2.5">
+<div class="p-3.5 rounded-xl bg-surface border border-outline-variant/50 flex items-start justify-between gap-3">
+<div>
+<span class="inline-block px-2 py-0.5 rounded bg-error-container text-on-error-container font-label-sm text-label-sm mb-1.5">Mendesak</span>
+<p class="font-title-md text-title-md text-primary leading-snug">Batas Akhir Daftar Ulang Taruna Jalur Prestasi Gelombang II</p>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-[20px] shrink-0">chevron_right</span>
+</div>
+<div class="p-3.5 rounded-xl bg-surface border border-outline-variant/50 flex items-start justify-between gap-3">
+<div>
+<span class="inline-block px-2 py-0.5 rounded bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-sm text-label-sm mb-1.5">Penting</span>
+<p class="font-title-md text-title-md text-primary leading-snug">Jadwal Pemeriksaan Kesehatan &amp; Kesamaptaan Semester Genap</p>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-[20px] shrink-0">chevron_right</span>
+</div>
+<div class="p-3.5 rounded-xl bg-surface border border-outline-variant/50 flex items-start justify-between gap-3">
+<div>
+<span class="inline-block px-2 py-0.5 rounded bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm mb-1.5">Normal</span>
+<p class="font-title-md text-title-md text-primary leading-snug">Pembukaan Beasiswa Riset Kelautan Tropis Tahun Akademik 2025/2026</p>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-[20px] shrink-0">chevron_right</span>
+</div>
+</div>
+</section>
+<!-- 9. Fasilitas Kemaritiman -->
+<section class="px-4 py-7 bg-surface" id="fasilitas">
+<div class="mb-4">
+<span class="font-label-sm text-label-sm text-secondary">INFRASTRUKTUR KAMPUS</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-primary mt-1">Fasilitas Kemaritiman</h2>
+</div>
+<div class="grid grid-cols-2 gap-3">
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant/50 overflow-hidden">
+<img class="w-full h-28 object-cover" data-alt="A high-tech Full Mission Bridge Simulator room with curved panoramic screens displaying a realistic ocean harbor approach, modern ship helm, radar consoles, and cool blue ambient lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBx7v_84NzBOzrb_e-ab5LSUdktm264jyp52WppaCZ9GsPWeG0AQFxFhGtVxxAxbmqEHZbN2LedNepHlAIADOFTUihqrOxj5rg2fyY7K2Uab6dWLHUn1DqnPhPLCS6UfQXrE0hQPQDkCydYLq4NCykRwWnY2bjjbTl0smSUnMIHs8yoYfEcRYRjxFxy_7euZBt25316tuOc-uCBzjLst8W_SW7MXMDvO9x2Hj0gPsyYrJwDKYNcqir-4z72OCZx_gc"/>
+<div class="p-3">
+<h3 class="font-label-lg text-label-lg text-primary leading-snug">Full Mission Bridge Simulator</h3>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant/50 overflow-hidden">
+<img class="w-full h-28 object-cover" data-alt="Close-up view of the training vessel KN Nusantara Jaya docked at a clean modern concrete pier under bright daylight, showing white hull, navy stripes, and maritime equipment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfPTJqsd1OPEQpje3sbAUFlbJ4A9wTrMVRGaZAtT4N7-U8ESJVZq0eyVEawq9qWpxO-es8GAndFSDa_8rKwNvDI89F_3e-8MWVOFD1aP7UVgNnbNm9o1PVsSiFPXV2d6cbfU6Aqow9GlxrElppYnEhm5JoAu6XoULxwlrjHC-yG0zWmglOeav-R2KO6MZVNXeNUfqD-bmJo2rl4KFBWNIFO0YnJhZv9Zi5l4p3k1CIh0MKk-miW5jIMD7ZWlInzkI"/>
+<div class="p-3">
+<h3 class="font-label-lg text-label-lg text-primary leading-snug">Kapal Latih KN Nusantara Jaya</h3>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant/50 overflow-hidden">
+<img class="w-full h-28 object-cover" data-alt="A modern integrated maritime training pier with safety davits, orange lifeboats, and calm blue harbor water in bright sunny weather. Clean institutional architecture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnVPR-8-N9ZzygTwLb8bJrIPfauF2xocp0_Z-blsBQX9wCyBlWK1qYWvoxYd0p7klECnEfDOtbIV4C9mb2DZzCmMEOHoa1BM6a56ym-70faf2N8Y7qziSnC989nkMpPF7qTRtrn94oQ5s2lwSZVQBupRWUhfFuiEyoYUaF9ooGOODQ9xwK2YdsOUYHdhixHEiuFtl2MIZKRY0WeOLIQ6zptkMHKIXqDiWjVB8WcUZVh_4bvPp-aBWFldk4QmCGWoQ"/>
+<div class="p-3">
+<h3 class="font-label-lg text-label-lg text-primary leading-snug">Dermaga Pendidikan Terpadu</h3>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant/50 overflow-hidden">
+<img class="w-full h-28 object-cover" data-alt="A bright, minimalist oceanography research laboratory with glass water tanks, digital marine sensors, and researchers examining water samples in crisp white lab coats." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGUlrHMVgDHDee5ANPC6nHO-KZ65ptfpgSdDKm-U59hfg9XR62dILA6ZDSjA3GsA9VLeMRf_R0PWBNTdpk8CYNKRUEfmCEXyeswfZMvMeOso3r7iPCfp-3c7_H9oVDp-ejIGsNIX5JS5Iiv6fZZo2dDS1hbD-VDXxmjBWwbNMtRTWtj2F1BKdFZpPbWhm2Q9S0sB26CGSizvHnVTL6O-Xn6TS2kWNF-fpbCcvd8_IDfo3ZdgjmQa9govxjf4SefHY"/>
+<div class="p-3">
+<h3 class="font-label-lg text-label-lg text-primary leading-snug">Laboratorium Oseanografi</h3>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- 10. Deep Navy Mobile Footer -->
+<footer class="bg-primary-container text-on-primary px-4 py-8">
+<div class="flex flex-col gap-6">
+<div>
+<div class="flex items-center gap-2.5 mb-3">
+<div class="w-9 h-9 rounded-lg bg-secondary/20 border border-secondary/30 flex items-center justify-center text-tertiary-fixed-dim">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">anchor</span>
+</div>
+<span class="font-headline-sm text-headline-sm text-on-primary">UNIMAR</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-primary-container">
+          Jl. Dermaga Nusantara No. 1, Tanjung Perak, Surabaya, Jawa Timur 60165
+        </p>
+</div>
+<div>
+<h4 class="font-label-lg text-label-lg text-on-primary mb-2.5">Tautan Cepat</h4>
+<div class="grid grid-cols-2 gap-y-2 gap-x-4">
+<a class="font-label-md text-label-md text-on-primary-container hover:text-on-primary transition-colors" href="#beranda">Beranda</a>
+<a class="font-label-md text-label-md text-on-primary-container hover:text-on-primary transition-colors" href="#profil">Profil</a>
+<a class="font-label-md text-label-md text-on-primary-container hover:text-on-primary transition-colors" href="#program-studi">Program Studi</a>
+<a class="font-label-md text-label-md text-on-primary-container hover:text-on-primary transition-colors" href="#pelatihan-bahari">Pelatihan Bahari</a>
+<a class="font-label-md text-label-md text-on-primary-container hover:text-on-primary transition-colors" href="#berita">Berita</a>
+<a class="font-label-md text-label-md text-on-primary-container hover:text-on-primary transition-colors" href="#berita">Pengumuman</a>
+<a class="font-label-md text-label-md text-on-primary-container hover:text-on-primary transition-colors" href="#fasilitas">Fasilitas</a>
+</div>
+</div>
+<div>
+<h4 class="font-label-lg text-label-lg text-on-primary mb-2">Kontak Resmi</h4>
+<div class="flex flex-col gap-1.5 font-body-sm text-body-sm text-on-primary-container">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-tertiary-fixed-dim">call</span>
+<span>(031) 329-8800</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-tertiary-fixed-dim">mail</span>
+<span>humas@unimar.ac.id</span>
+</div>
+</div>
+</div>
+<div class="pt-4 border-t border-on-primary-container/20">
+<p class="font-body-sm text-body-sm text-on-primary-container">
+          Â© 2025 Universitas Maritim Nusantara (UNIMAR). All rights reserved.
+        </p>
+</div>
+</div>
+</footer>
+<script>
+    const menuToggle = document.getElementById('menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    menuToggle.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    const filterPills = document.querySelectorAll('.filter-pill');
+    const courseCards = document.querySelectorAll('.course-card');
+
+    filterPills.forEach(pill => {
+      pill.addEventListener('click', () => {
+        filterPills.forEach(p => {
+          p.classList.remove('bg-primary-container', 'text-on-primary');
+          p.classList.add('bg-surface-container-low', 'text-on-surface-variant');
+        });
+        pill.classList.remove('bg-surface-container-low', 'text-on-surface-variant');
+        pill.classList.add('bg-primary-container', 'text-on-primary');
+
+        const filter = pill.getAttribute('data-filter');
+        courseCards.forEach(card => {
+          if (filter === 'all' || card.getAttribute('data-category') === filter) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+  </script>
+</body></html>

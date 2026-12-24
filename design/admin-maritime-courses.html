@@ -1,0 +1,627 @@
+﻿<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>UNIMAR Admin â€” Manajemen Pelatihan Bahari &amp; Jadwal Kapal Latih</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "secondary": "#006398",
+            "on-tertiary-container": "#c27c00",
+            "on-error-container": "#93000a",
+            "outline-variant": "#c4c6ce",
+            "on-secondary-fixed-variant": "#004b73",
+            "error": "#ba1a1a",
+            "on-background": "#191c1e",
+            "inverse-primary": "#b0c8eb",
+            "secondary-fixed-dim": "#93ccff",
+            "error-container": "#ffdad6",
+            "tertiary-container": "#361f00",
+            "on-surface": "#191c1e",
+            "inverse-surface": "#2d3133",
+            "on-secondary-container": "#00476e",
+            "on-tertiary": "#ffffff",
+            "on-primary-container": "#768dad",
+            "surface-bright": "#f7f9fb",
+            "secondary-fixed": "#cce5ff",
+            "tertiary": "#190c00",
+            "background": "#f7f9fb",
+            "on-secondary": "#ffffff",
+            "surface-container-low": "#f2f4f6",
+            "primary-fixed-dim": "#b0c8eb",
+            "surface-container": "#eceef0",
+            "surface-dim": "#d8dadc",
+            "on-secondary-fixed": "#001d31",
+            "surface": "#f7f9fb",
+            "outline": "#74777e",
+            "tertiary-fixed": "#ffddb8",
+            "on-tertiary-fixed-variant": "#653e00",
+            "surface-tint": "#49607e",
+            "on-primary": "#ffffff",
+            "primary-fixed": "#d2e4ff",
+            "on-primary-fixed-variant": "#314865",
+            "tertiary-fixed-dim": "#ffb95f",
+            "on-tertiary-fixed": "#2a1700",
+            "surface-variant": "#e0e3e5",
+            "surface-container-highest": "#e0e3e5",
+            "secondary-container": "#5bb8fe",
+            "surface-container-lowest": "#ffffff",
+            "surface-container-high": "#e6e8ea",
+            "on-error": "#ffffff",
+            "on-primary-fixed": "#001c37",
+            "on-surface-variant": "#43474d",
+            "inverse-on-surface": "#eff1f3",
+            "primary": "#000f22",
+            "primary-container": "#0a2540"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-lg": "1.5rem",
+            "space-xs": "0.25rem",
+            "space-md": "1rem",
+            "gutter": "1.5rem",
+            "space-xl": "2.5rem",
+            "margin": "2rem",
+            "space-sm": "0.5rem"
+          },
+          "fontFamily": {
+            "label-md": ["Inter"],
+            "display-lg": ["Plus Jakarta Sans"],
+            "display-lg-mobile": ["Plus Jakarta Sans"],
+            "body-sm": ["Inter"],
+            "headline-md": ["Plus Jakarta Sans"],
+            "label-sm": ["Inter"],
+            "title-md": ["Inter"],
+            "body-lg": ["Inter"],
+            "body-md": ["Inter"],
+            "headline-lg": ["Plus Jakarta Sans"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "title-lg": ["Plus Jakarta Sans"],
+            "label-lg": ["Inter"],
+            "headline-lg-mobile": ["Plus Jakarta Sans"]
+          },
+          "fontSize": {
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "display-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+            "headline-md": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "600" }],
+            "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "headline-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "headline-sm": ["22px", { "lineHeight": "30px", "fontWeight": "600" }],
+            "title-lg": ["18px", { "lineHeight": "26px", "fontWeight": "600" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "700" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .kpi-shadow {
+      box-shadow: 0 8px 24px rgba(10, 37, 64, 0.04);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface antialiased selection:bg-secondary-fixed selection:text-on-secondary-fixed">
+<div class="min-h-screen flex">
+<!-- Left Sidebar -->
+<aside class="w-[260px] shrink-0 bg-primary-container text-on-primary flex flex-col justify-between fixed inset-y-0 left-0 z-30">
+<div>
+<!-- Top Branding -->
+<div class="px-6 py-6 flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-secondary flex items-center justify-center shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-on-secondary text-[22px]" style="font-variation-settings: 'FILL' 1;">anchor</span>
+</div>
+<div class="min-w-0">
+<div class="font-headline-sm text-headline-sm text-on-primary tracking-tight leading-none">UNIMAR Admin</div>
+<span class="inline-flex items-center mt-1.5 px-2 py-0.5 rounded-lg bg-on-primary/10 text-primary-fixed font-label-sm text-label-sm">Administrator</span>
+</div>
+</div>
+<!-- Navigation Menu -->
+<nav aria-label="Navigasi Admin" class="px-3 mt-2 space-y-1">
+<a class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-primary-fixed-dim hover:bg-on-primary/10 hover:text-on-primary transition-colors duration-200 font-label-lg text-label-lg" href="#">
+<span class="material-symbols-outlined text-[20px]">dashboard</span>
+<span>Dashboard</span>
+</a>
+<a aria-current="page" class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl bg-secondary text-on-secondary shadow-sm font-label-lg text-label-lg transition-colors duration-200" href="#">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">sailing</span>
+<span>Pelatihan &amp; Kapal Latih</span>
+</a>
+<a class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-primary-fixed-dim hover:bg-on-primary/10 hover:text-on-primary transition-colors duration-200 font-label-lg text-label-lg" href="#">
+<span class="material-symbols-outlined text-[20px]">newspaper</span>
+<span>Berita Kampus</span>
+</a>
+<a class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-primary-fixed-dim hover:bg-on-primary/10 hover:text-on-primary transition-colors duration-200 font-label-lg text-label-lg" href="#">
+<span class="material-symbols-outlined text-[20px]">campaign</span>
+<span>Pengumuman</span>
+</a>
+<a class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-primary-fixed-dim hover:bg-on-primary/10 hover:text-on-primary transition-colors duration-200 font-label-lg text-label-lg" href="#">
+<span class="material-symbols-outlined text-[20px]">school</span>
+<span>Program Studi</span>
+</a>
+<a class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-primary-fixed-dim hover:bg-on-primary/10 hover:text-on-primary transition-colors duration-200 font-label-lg text-label-lg" href="#">
+<span class="material-symbols-outlined text-[20px]">apartment</span>
+<span>Fasilitas</span>
+</a>
+<a class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-primary-fixed-dim hover:bg-on-primary/10 hover:text-on-primary transition-colors duration-200 font-label-lg text-label-lg" href="#">
+<span class="material-symbols-outlined text-[20px]">group</span>
+<span>Manajemen Pengguna</span>
+</a>
+</nav>
+</div>
+<!-- Bottom Section -->
+<div class="p-4 border-t border-on-primary/10">
+<button class="w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-primary-fixed-dim hover:bg-error/20 hover:text-on-primary transition-colors duration-200 font-label-lg text-label-lg" onclick="showToast('Sesi administrator berakhir. Mengalihkan ke halaman login...')" type="button">
+<span class="material-symbols-outlined text-[20px]">logout</span>
+<span>Keluar / Logout</span>
+</button>
+</div>
+</aside>
+<!-- Main Content Area -->
+<div class="flex-1 pl-[260px] flex flex-col min-w-0">
+<!-- Top Header Bar -->
+<header class="sticky top-0 z-20 bg-surface-container-lowest shadow-sm px-8 py-4 flex items-center justify-between gap-6">
+<div class="min-w-0">
+<h1 class="font-headline-sm text-headline-sm text-primary truncate">Manajemen Pelatihan Bahari &amp; Jadwal Kapal Latih</h1>
+</div>
+<div class="flex items-center gap-5 shrink-0">
+<!-- Active User Profile -->
+<div class="flex items-center gap-3 pr-5 border-r border-outline-variant/50">
+<img class="w-9 h-9 rounded-full object-cover ring-2 ring-secondary-fixed" data-alt="A clean, professional headshot portrait of an Indonesian male university administrator in his late thirties wearing a crisp navy blue blazer and white collared shirt, smiling warmly with confident academic poise. Soft neutral studio lighting against a bright minimalist off-white background, matching a modern corporate light-mode maritime university portal aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRgLfhz5iadcSXaaaAV6LP2u84BaCj4wr0SvMLec3Qfk6r2BQcsHTr6gCo9AHvQ1Y1kaJt4qDVxY2X6OlQATth2bCzLHsUq6bgofQw_HQ5fPBU5es0_crtq4V4IM8N4JdK1q06Uh3YZp_-N9Z32LnhW5rHIG6H_kdMHYqrmzQzURJLTyfIRRPRD4l0l7mMASmF6RWemGuspvYlneV_LH5wCcvM231gK6W2bLAmq9pLSgAo7-hPKvggEvEo7Wm5wDI"/>
+<div class="text-left">
+<div class="font-label-lg text-label-lg text-on-surface leading-tight">Ahmad Syarif</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Admin</div>
+</div>
+</div>
+<!-- Primary CTA -->
+<button class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-tertiary-fixed-dim hover:bg-tertiary-fixed text-on-tertiary-fixed font-label-lg text-label-lg transition-colors duration-200 active:scale-95" onclick="showToast('Membuka formulir tambah jadwal kapal latih &amp; pelatihan baru...')" type="button">
+<span class="material-symbols-outlined text-[20px]">add</span>
+<span>+ Tambah Jadwal / Pelatihan</span>
+</button>
+</div>
+</header>
+<!-- Main Workspace -->
+<main class="p-8 space-y-6 max-w-[1440px] w-full mx-auto">
+<!-- Summary KPI Row -->
+<section aria-label="Ringkasan Statistik" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-6">
+<!-- KPI 1 -->
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant/40 p-6 kpi-shadow flex items-start justify-between gap-4">
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant">Total Program Bahari</p>
+<p class="font-headline-lg text-headline-lg text-primary mt-2">24</p>
+<p class="font-body-sm text-body-sm text-secondary mt-1.5 flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">trending_up</span>
+<span>+3 semester ini</span>
+</p>
+</div>
+<div class="w-11 h-11 rounded-xl bg-secondary-fixed flex items-center justify-center text-secondary shrink-0">
+<span class="material-symbols-outlined text-[24px]">directions_boat</span>
+</div>
+</div>
+<!-- KPI 2 -->
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant/40 p-6 kpi-shadow flex items-start justify-between gap-4">
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant">Pendaftaran Dibuka</p>
+<p class="font-headline-lg text-headline-lg text-primary mt-2">8</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1.5">Aktif menerima taruna</p>
+</div>
+<div class="w-11 h-11 rounded-xl bg-primary-fixed flex items-center justify-center text-on-primary-fixed-variant shrink-0">
+<span class="material-symbols-outlined text-[24px]">check_circle</span>
+</div>
+</div>
+<!-- KPI 3 -->
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant/40 p-6 kpi-shadow flex items-start justify-between gap-4">
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant">Jadwal Kapal Latih Aktif</p>
+<p class="font-headline-lg text-headline-lg text-primary mt-2">5</p>
+<p class="font-body-sm text-body-sm text-on-tertiary-container mt-1.5">2 kapal sedang berlayar</p>
+</div>
+<div class="w-11 h-11 rounded-xl bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed-variant shrink-0">
+<span class="material-symbols-outlined text-[24px]">anchor</span>
+</div>
+</div>
+<!-- KPI 4 -->
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant/40 p-6 kpi-shadow flex items-start justify-between gap-4">
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant">Total Kuota Peserta</p>
+<p class="font-headline-lg text-headline-lg text-primary mt-2">640</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1.5">78% terisi</p>
+</div>
+<div class="w-11 h-11 rounded-xl bg-surface-container-high flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[24px]">groups</span>
+</div>
+</div>
+</section>
+<!-- Data Table Card -->
+<section class="bg-surface-container-lowest rounded-xl border border-outline-variant/40 kpi-shadow overflow-hidden">
+<!-- Toolbar / Filter Row -->
+<div class="p-6 border-b border-outline-variant/40 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+<div class="relative flex-1 max-w-md">
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none">search</span>
+<input class="w-full pl-10 pr-4 py-2.5 rounded-lg border border-outline-variant bg-surface-container-lowest text-on-surface placeholder:text-on-surface-variant/70 font-body-sm text-body-sm focus:border-secondary focus:ring-2 focus:ring-secondary/20 outline-none transition-all" id="searchInput" placeholder="Cari judul pelatihan, kapal latih, atau rute..." type="text"/>
+</div>
+<div class="flex flex-wrap items-center gap-3">
+<div class="flex items-center gap-2">
+<label class="font-label-md text-label-md text-on-surface-variant" for="filterJenis">Jenis:</label>
+<select class="rounded-lg border border-outline-variant bg-surface-container-lowest text-on-surface font-body-sm text-body-sm py-2 pl-3 pr-8 focus:border-secondary focus:ring-2 focus:ring-secondary/20 outline-none" id="filterJenis">
+<option value="all">Semua Jenis</option>
+<option value="Jadwal Kapal Latih">Jadwal Kapal Latih</option>
+<option value="Pelatihan Bahari">Pelatihan Bahari</option>
+<option value="Sertifikasi">Sertifikasi</option>
+</select>
+</div>
+<div class="flex items-center gap-2">
+<label class="font-label-md text-label-md text-on-surface-variant" for="filterStatus">Status:</label>
+<select class="rounded-lg border border-outline-variant bg-surface-container-lowest text-on-surface font-body-sm text-body-sm py-2 pl-3 pr-8 focus:border-secondary focus:ring-2 focus:ring-secondary/20 outline-none" id="filterStatus">
+<option value="all">Semua Status</option>
+<option value="Dibuka">Dibuka</option>
+<option value="Berlangsung">Berlangsung</option>
+<option value="Akan Datang">Akan Datang</option>
+<option value="Selesai">Selesai</option>
+</select>
+</div>
+</div>
+</div>
+<!-- Table -->
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low border-b border-outline-variant/40">
+<th class="py-3.5 px-6 font-label-md text-label-md text-on-surface-variant">Judul &amp; Slug</th>
+<th class="py-3.5 px-4 font-label-md text-label-md text-on-surface-variant">Jenis</th>
+<th class="py-3.5 px-4 font-label-md text-label-md text-on-surface-variant">Kapal Latih &amp; Rute</th>
+<th class="py-3.5 px-4 font-label-md text-label-md text-on-surface-variant">Jadwal Mulai-Selesai</th>
+<th class="py-3.5 px-4 font-label-md text-label-md text-on-surface-variant">Kuota</th>
+<th class="py-3.5 px-4 font-label-md text-label-md text-on-surface-variant">Status</th>
+<th class="py-3.5 px-6 font-label-md text-label-md text-on-surface-variant text-right">Aksi</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/40" id="courseTableBody">
+<!-- Row 1 -->
+<tr class="course-row hover:bg-surface-container-low/60 transition-colors" data-jenis="Jadwal Kapal Latih" data-status="Berlangsung">
+<td class="py-4 px-6">
+<div class="font-title-md text-title-md text-on-surface">Pelayaran Praktik Navigasi Laut Jawa &amp; Kalimantan</div>
+<div class="font-mono text-xs text-on-surface-variant mt-0.5">/pelayaran-navigasi-laut-jawa</div>
+</td>
+<td class="py-4 px-4 whitespace-nowrap">
+<span class="inline-flex items-center px-2.5 py-1 rounded-lg bg-secondary-fixed text-on-secondary-fixed font-label-md text-label-md">Jadwal Kapal Latih</span>
+</td>
+<td class="py-4 px-4">
+<div class="font-label-lg text-label-lg text-on-surface">KN Nusantara Jaya</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Surabaya â€“ Makassar â€“ Banjarmasin</div>
+</td>
+<td class="py-4 px-4 whitespace-nowrap font-body-sm text-body-sm text-on-surface">12 Mei 2025 â€“ 26 Mei 2025</td>
+<td class="py-4 px-4 whitespace-nowrap">
+<div class="flex items-center justify-between gap-2 font-label-md text-label-md text-on-surface mb-1">
+<span>24 / 30</span>
+<span class="text-on-surface-variant">80%</span>
+</div>
+<div class="w-24 h-1.5 rounded-full bg-surface-container-high overflow-hidden">
+<div class="h-full bg-secondary rounded-full" style="width: 80%;"></div>
+</div>
+</td>
+<td class="py-4 px-4 whitespace-nowrap">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-md text-label-md">
+<span class="w-1.5 h-1.5 rounded-full bg-on-tertiary-container"></span>
+                      Berlangsung
+                    </span>
+</td>
+<td class="py-4 px-6 whitespace-nowrap text-right">
+<div class="inline-flex items-center gap-1">
+<button class="p-2 rounded-lg text-on-surface-variant hover:text-secondary hover:bg-secondary-fixed/50 transition-colors" onclick="showToast('Mengedit: Pelayaran Praktik Navigasi Laut Jawa &amp; Kalimantan')" title="Edit" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button class="p-2 rounded-lg text-on-surface-variant hover:text-error hover:bg-error-container/50 transition-colors" onclick="showToast('Konfirmasi hapus jadwal KN Nusantara Jaya?')" title="Hapus" type="button">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="course-row hover:bg-surface-container-low/60 transition-colors" data-jenis="Jadwal Kapal Latih" data-status="Dibuka">
+<td class="py-4 px-6">
+<div class="font-title-md text-title-md text-on-surface">Ekspedisi Pelayaran Samudra &amp; Oseanografi</div>
+<div class="font-mono text-xs text-on-surface-variant mt-0.5">/ekspedisi-pelayaran-samudra</div>
+</td>
+<td class="py-4 px-4 whitespace-nowrap">
+<span class="inline-flex items-center px-2.5 py-1 rounded-lg bg-secondary-fixed text-on-secondary-fixed font-label-md text-label-md">Jadwal Kapal Latih</span>
+</td>
+<td class="py-4 px-4">
+<div class="font-label-lg text-label-lg text-on-surface">KM Samudra Bakti</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Jakarta â€“ Semarang â€“ Benoa</div>
+</td>
+<td class="py-4 px-4 whitespace-nowrap font-body-sm text-body-sm text-on-surface">02 Jun 2025 â€“ 18 Jun 2025</td>
+<td class="py-4 px-4 whitespace-nowrap">
+<div class="flex items-center justify-between gap-2 font-label-md text-label-md text-on-surface mb-1">
+<span>18 / 25</span>
+<span class="text-on-surface-variant">72%</span>
+</div>
+<div class="w-24 h-1.5 rounded-full bg-surface-container-high overflow-hidden">
+<div class="h-full bg-secondary rounded-full" style="width: 72%;"></div>
+</div>
+</td>
+<td class="py-4 px-4 whitespace-nowrap">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-md text-label-md">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                      Dibuka
+                    </span>
+</td>
+<td class="py-4 px-6 whitespace-nowrap text-right">
+<div class="inline-flex items-center gap-1">
+<button class="p-2 rounded-lg text-on-surface-variant hover:text-secondary hover:bg-secondary-fixed/50 transition-colors" onclick="showToast('Mengedit: Ekspedisi Pelayaran Samudra &amp; Oseanografi')" title="Edit" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button class="p-2 rounded-lg text-on-surface-variant hover:text-error hover:bg-error-container/50 transition-colors" onclick="showToast('Konfirmasi hapus jadwal KM Samudra Bakti?')" title="Hapus" type="button">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="course-row hover:bg-surface-container-low/60 transition-colors" data-jenis="Sertifikasi" data-status="Selesai">
+<td class="py-4 px-6">
+<div class="font-title-md text-title-md text-on-surface">Basic Safety Training (BST) STCW 2010</div>
+<div class="font-mono text-xs text-on-surface-variant mt-0.5">/basic-safety-training-stcw</div>
+</td>
+<td class="py-4 px-4 whitespace-nowrap">
+<span class="inline-flex items-center px-2.5 py-1 rounded-lg bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-md text-label-md">Sertifikasi</span>
+</td>
+<td class="py-4 px-4">
+<div class="font-label-lg text-label-lg text-on-surface">Lab Keselamatan Maritim</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Kampus Utama UNIMAR</div>
+</td>
+<td class="py-4 px-4 whitespace-nowrap font-body-sm text-body-sm text-on-surface">19 Mei 2025 â€“ 24 Mei 2025</td>
+<td class="py-4 px-4 whitespace-nowrap">
+<div class="flex items-center justify-between gap-2 font-label-md text-label-md text-on-surface mb-1">
+<span>40 / 40</span>
+<span class="text-on-surface-variant">100%</span>
+</div>
+<div class="w-24 h-1.5 rounded-full bg-surface-container-high overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 100%;"></div>
+</div>
+</td>
+<td class="py-4 px-4 whitespace-nowrap">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-highest text-on-surface-variant font-label-md text-label-md">
+<span class="w-1.5 h-1.5 rounded-full bg-outline"></span>
+                      Selesai
+                    </span>
+</td>
+<td class="py-4 px-6 whitespace-nowrap text-right">
+<div class="inline-flex items-center gap-1">
+<button class="p-2 rounded-lg text-on-surface-variant hover:text-secondary hover:bg-secondary-fixed/50 transition-colors" onclick="showToast('Mengedit: Basic Safety Training (BST) STCW 2010')" title="Edit" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button class="p-2 rounded-lg text-on-surface-variant hover:text-error hover:bg-error-container/50 transition-colors" onclick="showToast('Konfirmasi hapus sertifikasi BST STCW 2010?')" title="Hapus" type="button">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 4 -->
+<tr class="course-row hover:bg-surface-container-low/60 transition-colors" data-jenis="Pelatihan Bahari" data-status="Dibuka">
+<td class="py-4 px-6">
+<div class="font-title-md text-title-md text-on-surface">Full Mission Bridge Simulator (FMBS)</div>
+<div class="font-mono text-xs text-on-surface-variant mt-0.5">/full-mission-bridge-simulator</div>
+</td>
+<td class="py-4 px-4 whitespace-nowrap">
+<span class="inline-flex items-center px-2.5 py-1 rounded-lg bg-primary-fixed text-on-primary-fixed font-label-md text-label-md">Pelatihan Bahari</span>
+</td>
+<td class="py-4 px-4">
+<div class="font-label-lg text-label-lg text-on-surface">Gedung Simulator Lt. 3</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Kampus Utama UNIMAR</div>
+</td>
+<td class="py-4 px-4 whitespace-nowrap font-body-sm text-body-sm text-on-surface">09 Jun 2025 â€“ 14 Jun 2025</td>
+<td class="py-4 px-4 whitespace-nowrap">
+<div class="flex items-center justify-between gap-2 font-label-md text-label-md text-on-surface mb-1">
+<span>12 / 16</span>
+<span class="text-on-surface-variant">75%</span>
+</div>
+<div class="w-24 h-1.5 rounded-full bg-surface-container-high overflow-hidden">
+<div class="h-full bg-secondary rounded-full" style="width: 75%;"></div>
+</div>
+</td>
+<td class="py-4 px-4 whitespace-nowrap">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-md text-label-md">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                      Dibuka
+                    </span>
+</td>
+<td class="py-4 px-6 whitespace-nowrap text-right">
+<div class="inline-flex items-center gap-1">
+<button class="p-2 rounded-lg text-on-surface-variant hover:text-secondary hover:bg-secondary-fixed/50 transition-colors" onclick="showToast('Mengedit: Full Mission Bridge Simulator (FMBS)')" title="Edit" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button class="p-2 rounded-lg text-on-surface-variant hover:text-error hover:bg-error-container/50 transition-colors" onclick="showToast('Konfirmasi hapus pelatihan FMBS?')" title="Hapus" type="button">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 5 -->
+<tr class="course-row hover:bg-surface-container-low/60 transition-colors" data-jenis="Sertifikasi" data-status="Akan Datang">
+<td class="py-4 px-6">
+<div class="font-title-md text-title-md text-on-surface">Advanced Fire Fighting (AFF) Maritim</div>
+<div class="font-mono text-xs text-on-surface-variant mt-0.5">/advanced-fire-fighting-maritim</div>
+</td>
+<td class="py-4 px-4 whitespace-nowrap">
+<span class="inline-flex items-center px-2.5 py-1 rounded-lg bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-md text-label-md">Sertifikasi</span>
+</td>
+<td class="py-4 px-4">
+<div class="font-label-lg text-label-lg text-on-surface">Lapangan Latih Damkar</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Dermaga Latih UNIMAR</div>
+</td>
+<td class="py-4 px-4 whitespace-nowrap font-body-sm text-body-sm text-on-surface">23 Jun 2025 â€“ 27 Jun 2025</td>
+<td class="py-4 px-4 whitespace-nowrap">
+<div class="flex items-center justify-between gap-2 font-label-md text-label-md text-on-surface mb-1">
+<span>15 / 24</span>
+<span class="text-on-surface-variant">63%</span>
+</div>
+<div class="w-24 h-1.5 rounded-full bg-surface-container-high overflow-hidden">
+<div class="h-full bg-secondary rounded-full" style="width: 63%;"></div>
+</div>
+</td>
+<td class="py-4 px-4 whitespace-nowrap">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-md text-label-md">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+                      Akan Datang
+                    </span>
+</td>
+<td class="py-4 px-6 whitespace-nowrap text-right">
+<div class="inline-flex items-center gap-1">
+<button class="p-2 rounded-lg text-on-surface-variant hover:text-secondary hover:bg-secondary-fixed/50 transition-colors" onclick="showToast('Mengedit: Advanced Fire Fighting (AFF) Maritim')" title="Edit" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button class="p-2 rounded-lg text-on-surface-variant hover:text-error hover:bg-error-container/50 transition-colors" onclick="showToast('Konfirmasi hapus sertifikasi AFF?')" title="Hapus" type="button">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 6 -->
+<tr class="course-row hover:bg-surface-container-low/60 transition-colors" data-jenis="Pelatihan Bahari" data-status="Akan Datang">
+<td class="py-4 px-6">
+<div class="font-title-md text-title-md text-on-surface">Pengoperasian Mesin Kapal Diesel Utama</div>
+<div class="font-mono text-xs text-on-surface-variant mt-0.5">/pengoperasian-mesin-kapal-diesel</div>
+</td>
+<td class="py-4 px-4 whitespace-nowrap">
+<span class="inline-flex items-center px-2.5 py-1 rounded-lg bg-primary-fixed text-on-primary-fixed font-label-md text-label-md">Pelatihan Bahari</span>
+</td>
+<td class="py-4 px-4">
+<div class="font-label-lg text-label-lg text-on-surface">KM Samudra Bakti</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Surabaya â€“ Balikpapan</div>
+</td>
+<td class="py-4 px-4 whitespace-nowrap font-body-sm text-body-sm text-on-surface">01 Jul 2025 â€“ 10 Jul 2025</td>
+<td class="py-4 px-4 whitespace-nowrap">
+<div class="flex items-center justify-between gap-2 font-label-md text-label-md text-on-surface mb-1">
+<span>10 / 20</span>
+<span class="text-on-surface-variant">50%</span>
+</div>
+<div class="w-24 h-1.5 rounded-full bg-surface-container-high overflow-hidden">
+<div class="h-full bg-secondary rounded-full" style="width: 50%;"></div>
+</div>
+</td>
+<td class="py-4 px-4 whitespace-nowrap">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-md text-label-md">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+                      Akan Datang
+                    </span>
+</td>
+<td class="py-4 px-6 whitespace-nowrap text-right">
+<div class="inline-flex items-center gap-1">
+<button class="p-2 rounded-lg text-on-surface-variant hover:text-secondary hover:bg-secondary-fixed/50 transition-colors" onclick="showToast('Mengedit: Pengoperasian Mesin Kapal Diesel Utama')" title="Edit" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+</button>
+<button class="p-2 rounded-lg text-on-surface-variant hover:text-error hover:bg-error-container/50 transition-colors" onclick="showToast('Konfirmasi hapus pelatihan mesin kapal diesel?')" title="Hapus" type="button">
+<span class="material-symbols-outlined text-[18px]">delete</span>
+</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+<!-- Empty State (hidden by default) -->
+<div class="hidden py-12 px-6 text-center" id="emptyState">
+<span class="material-symbols-outlined text-[40px] text-outline">sailing</span>
+<p class="font-title-md text-title-md text-on-surface mt-2">Tidak ada data pelatihan yang sesuai</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Coba ubah kata kunci pencarian atau filter status.</p>
+</div>
+</div>
+<!-- Pagination Controls -->
+<div class="px-6 py-4 border-t border-outline-variant/40 bg-surface-container-lowest flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+<p class="font-body-sm text-body-sm text-on-surface-variant" id="paginationSummary">Menampilkan 1â€“6 dari 24 data</p>
+<div class="flex items-center gap-1.5">
+<button class="px-3 py-1.5 rounded-lg border border-outline-variant text-on-surface-variant hover:bg-surface-container-low font-label-md text-label-md transition-colors" type="button">Sebelumnya</button>
+<button class="w-8 h-8 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md" type="button">1</button>
+<button class="w-8 h-8 rounded-lg border border-outline-variant text-on-surface hover:bg-surface-container-low font-label-md text-label-md transition-colors" type="button">2</button>
+<button class="w-8 h-8 rounded-lg border border-outline-variant text-on-surface hover:bg-surface-container-low font-label-md text-label-md transition-colors" type="button">3</button>
+<button class="w-8 h-8 rounded-lg border border-outline-variant text-on-surface hover:bg-surface-container-low font-label-md text-label-md transition-colors" type="button">4</button>
+<button class="px-3 py-1.5 rounded-lg border border-outline-variant text-on-surface hover:bg-surface-container-low font-label-md text-label-md transition-colors" type="button">Berikutnya</button>
+</div>
+</div>
+</section>
+</main>
+</div>
+</div>
+<!-- Toast Notification -->
+<div class="fixed bottom-6 right-6 z-50 hidden items-center gap-2.5 px-4 py-3 rounded-xl bg-primary-container text-on-primary shadow-lg font-body-sm text-body-sm" id="toast">
+<span class="material-symbols-outlined text-[18px] text-tertiary-fixed-dim">info</span>
+<span id="toastMessage"></span>
+</div>
+<script>
+    const searchInput = document.getElementById('searchInput');
+    const filterJenis = document.getElementById('filterJenis');
+    const filterStatus = document.getElementById('filterStatus');
+    const rows = document.querySelectorAll('.course-row');
+    const emptyState = document.getElementById('emptyState');
+    const paginationSummary = document.getElementById('paginationSummary');
+
+    function filterTable() {
+      const query = searchInput.value.toLowerCase().trim();
+      const jenis = filterJenis.value;
+      const status = filterStatus.value;
+      let visibleCount = 0;
+
+      rows.forEach((row) => {
+        const text = row.textContent.toLowerCase();
+        const rowJenis = row.getAttribute('data-jenis');
+        const rowStatus = row.getAttribute('data-status');
+
+        const matchesQuery = !query || text.includes(query);
+        const matchesJenis = jenis === 'all' || rowJenis === jenis;
+        const matchesStatus = status === 'all' || rowStatus === status;
+
+        if (matchesQuery && matchesJenis && matchesStatus) {
+          row.classList.remove('hidden');
+          visibleCount++;
+        } else {
+          row.classList.add('hidden');
+        }
+      });
+
+      emptyState.classList.toggle('hidden', visibleCount > 0);
+      paginationSummary.textContent = visibleCount === 6 && !query && jenis === 'all' && status === 'all'
+        ? 'Menampilkan 1â€“6 dari 24 data'
+        : `Menampilkan ${visibleCount} dari 6 data pada halaman ini`;
+    }
+
+    searchInput.addEventListener('input', filterTable);
+    filterJenis.addEventListener('change', filterTable);
+    filterStatus.addEventListener('change', filterTable);
+
+    let toastTimer;
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      const toastMessage = document.getElementById('toastMessage');
+      toastMessage.textContent = message;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 2800);
+    }
+  </script>
+</body></html>
