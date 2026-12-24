@@ -8,6 +8,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="/images/logo-unimar.png">
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
 <body class="min-h-screen flex flex-col bg-slate-50 text-slate-900 font-sans antialiased overflow-x-hidden" x-data="{ mobileMenuOpen: false }">
@@ -40,14 +41,9 @@
             <div class="flex items-center justify-between h-18 py-3 gap-3">
                 {{-- Brand Logo --}}
                 <a href="{{ route('home') }}" class="flex items-center gap-3 min-w-0">
-                    <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-sky-500 to-sky-700 flex items-center justify-center shadow-inner border border-sky-300/30 shrink-0">
-                        <svg class="w-6 h-6 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <circle cx="12" cy="5" r="2"/>
-                            <line x1="12" y1="7" x2="12" y2="21"/>
-                            <line x1="8" y1="11" x2="16" y2="11"/>
-                            <path d="M5 15a7 7 0 0 0 14 0"/>
-                        </svg>
-                    </div>
+                    <img src="/images/logo-unimar.png"
+                         alt="Lambang Universitas Maritim Nusantara"
+                         class="w-12 h-12 rounded-xl object-cover border border-amber-400/50 shadow-md bg-[#071b30] shrink-0">
                     <div class="truncate">
                         <span class="block font-display font-extrabold text-lg sm:text-xl tracking-tight leading-none text-white">UNIMAR</span>
                         <span class="block text-[11px] sm:text-xs text-sky-200 font-medium truncate">Universitas Maritim Nusantara</span>
@@ -155,7 +151,9 @@
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
                 <div class="space-y-3">
                     <div class="flex items-center gap-3">
-                        <div class="w-10 h-10 rounded-lg bg-sky-600 flex items-center justify-center text-white font-extrabold">U</div>
+                        <img src="/images/logo-unimar.png"
+                             alt="Lambang UNIMAR"
+                             class="w-12 h-12 rounded-xl object-cover border border-amber-400/50 bg-[#0a2540] shrink-0">
                         <div>
                             <div class="font-display font-bold text-white text-lg">UNIMAR</div>
                             <div class="text-xs text-sky-300">Universitas Maritim Nusantara</div>

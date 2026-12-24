@@ -36,7 +36,7 @@
 
                 <div class="lg:col-span-5">
                     <div class="rounded-2xl overflow-hidden border border-sky-400/30 shadow-2xl bg-[#071b30]">
-                        <img src="/images/course-ship.svg" alt="Kapal Latih KN Nusantara Jaya UNIMAR" class="w-full h-auto object-cover">
+                        <img src="/images/kapal-latih-nusantara.jpg" alt="Kapal Latih KN Nusantara Jaya UNIMAR" class="w-full h-64 sm:h-72 object-cover">
                         <div class="p-4 bg-[#071b30]/95 border-t border-white/10 flex items-center justify-between gap-3 text-xs sm:text-sm">
                             <div>
                                 <span class="text-amber-400 font-bold block">Armada Aktif: KN Nusantara Jaya</span>
@@ -78,7 +78,11 @@
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
                 <div class="lg:col-span-4">
                     <div class="max-w-xs mx-auto rounded-2xl overflow-hidden shadow-lg border border-slate-200 bg-[#0a2540]">
-                        <img src="/images/rector.svg" alt="Rektor Universitas Maritim Nusantara" class="w-full h-auto">
+                        <img src="/images/rector-portrait.jpg" alt="Rektor Universitas Maritim Nusantara" class="w-full h-80 object-cover object-top">
+                        <div class="px-4 py-3 bg-[#0a2540] text-center border-t border-amber-500/40">
+                            <div class="text-xs font-bold text-amber-400">REKTOR UNIMAR</div>
+                            <div class="text-xs font-semibold text-white mt-0.5">Prof. Dr. Ir. H. Samudra Wijaya, M.Mar.E.</div>
+                        </div>
                     </div>
                 </div>
                 <div class="lg:col-span-8 space-y-5">
@@ -274,22 +278,31 @@
 
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
                 @foreach ($studyPrograms as $program)
-                    <div class="rounded-2xl border border-slate-200 bg-slate-50/70 hover:bg-white p-6 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                    <div class="rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-sm hover:shadow-md transition flex flex-col justify-between">
                         <div>
-                            <div class="flex items-center justify-between gap-2 mb-3">
-                                <span class="px-2.5 py-1 rounded-md bg-[#0a2540] text-white text-xs font-bold">{{ $program->degree_level }} • {{ $program->code }}</span>
-                                <span class="px-2.5 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-bold">Akreditasi {{ $program->accreditation }}</span>
+                            <div class="relative h-44 bg-[#0a2540] overflow-hidden">
+                                <img src="{{ $program->imageUrl() ?? '/images/prodi-nautika.jpg' }}"
+                                     alt="{{ $program->name }}"
+                                     class="w-full h-full object-cover">
+                                <div class="absolute top-3 left-3">
+                                    <span class="px-2.5 py-1 rounded-md bg-[#0a2540]/90 text-white text-xs font-bold backdrop-blur-sm">{{ $program->degree_level }} • {{ $program->code }}</span>
+                                </div>
+                                <div class="absolute top-3 right-3">
+                                    <span class="px-2.5 py-1 rounded-full bg-amber-400 text-[#0a2540] text-xs font-bold shadow">Akreditasi {{ $program->accreditation }}</span>
+                                </div>
                             </div>
-                            <h3 class="font-display font-bold text-lg text-[#0a2540] mb-2">
-                                <a href="{{ route('study-programs.show', $program->slug) }}" class="hover:text-sky-700">
-                                    {{ $program->name }}
-                                </a>
-                            </h3>
-                            <p class="text-sm text-slate-600 line-clamp-3 leading-relaxed">
-                                {{ $program->description }}
-                            </p>
+                            <div class="p-5 pb-0">
+                                <h3 class="font-display font-bold text-lg text-[#0a2540] mb-2">
+                                    <a href="{{ route('study-programs.show', $program->slug) }}" class="hover:text-sky-700">
+                                        {{ $program->name }}
+                                    </a>
+                                </h3>
+                                <p class="text-sm text-slate-600 line-clamp-3 leading-relaxed">
+                                    {{ $program->description }}
+                                </p>
+                            </div>
                         </div>
-                        <div class="mt-5 pt-4 border-t border-slate-200 flex items-center justify-between text-xs">
+                        <div class="m-5 mb-0 px-0 py-4 border-t border-slate-100 flex items-center justify-between text-xs">
                             <span class="text-slate-500 truncate">Kaprodi: {{ $program->head_of_program }}</span>
                             <a href="{{ route('study-programs.show', $program->slug) }}" class="font-bold text-sky-700 hover:text-sky-900 shrink-0 ml-2">
                                 Kurikulum &rarr;

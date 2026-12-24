@@ -51,7 +51,7 @@ class DatabaseSeeder extends Seeder
                 'status' => 'open',
                 'description' => 'Pelayaran praktik lintas Alur Laut Kepulauan Indonesia II di atas Kapal Latih KN Nusantara Jaya. Taruna mempraktikkan penentuan posisi kapal dengan sextant astronomi, pembacaan ECDIS, manuver olah gerak kapal di alur sempit, serta prosedur jaga anjungan 24 jam sesuai standar STCW IMO.',
                 'requirements' => 'Taruna aktif semester III ke atas, lulus mata kuliah Navigasi Datar, memiliki sertifikat Basic Safety Training (BST) aktif, dan surat keterangan sehat maritim.',
-                'image' => '/images/course-ship.svg',
+                'image' => '/images/kapal-latih-nusantara.jpg',
                 'is_published' => true,
             ],
             [
@@ -69,7 +69,7 @@ class DatabaseSeeder extends Seeder
                 'status' => 'open',
                 'description' => 'Pelatihan keselamatan dasar kepelautan mencakup Personal Survival Techniques (PST), Fire Prevention and Fire Fighting (FPFF), Elementary First Aid (EFA), serta Personal Safety and Social Responsibilities (PSSR). Terbuka bagi mahasiswa, pelaut pemula, dan kru kapal niaga.',
                 'requirements' => 'Usia minimal 18 tahun, fotokopi KTP, surat bebas buta warna dari klinik kesehatan pelayaran.',
-                'image' => '/images/course-safety.svg',
+                'image' => '/images/diklat-bst-survival.jpg',
                 'is_published' => true,
             ],
             [
@@ -87,7 +87,7 @@ class DatabaseSeeder extends Seeder
                 'status' => 'upcoming',
                 'description' => 'Pelayaran kolaborasi riset dosen dan mahasiswa untuk pengambilan sampel arus laut, salinitas CTD, serta pemetaan dasar laut menggunakan Multibeam Echosounder di perairan Laut Jawa.',
                 'requirements' => 'Mahasiswa Ilmu Kelautan atau Teknik Perkapalan, mampu mengoperasikan perangkat lunak pemetaan GIS dasar.',
-                'image' => '/images/course-ship.svg',
+                'image' => '/images/kapal-riset-samudra.jpg',
                 'is_published' => true,
             ],
             [
@@ -105,7 +105,7 @@ class DatabaseSeeder extends Seeder
                 'status' => 'ongoing',
                 'description' => 'Simulasi pengendalian kapal tanker dan kontainer dalam kondisi cuaca ekstrem, kabut tebal, dan lalu lintas selat padat menggunakan radar ARPA serta sistem kemudi terintegrasi.',
                 'requirements' => 'Memahami dasar COLREGs (Peraturan Pencegahan Tubrukan di Laut).',
-                'image' => '/images/course-simulator.svg',
+                'image' => '/images/fasilitas-bridge-simulator.jpg',
                 'is_published' => true,
             ],
             [
@@ -123,7 +123,7 @@ class DatabaseSeeder extends Seeder
                 'status' => 'open',
                 'description' => 'Praktik langsung perawatan mesin induk kapal, sistem bahan bakar marine diesel, sinkronisasi generator bantu, dan pemantauan ruang kontrol kamar mesin (Engine Control Room).',
                 'requirements' => 'Taruna Teknika / Teknik Perkapalan atau teknisi kapal dengan pengalaman dasar mesin diesel.',
-                'image' => '/images/course-simulator.svg',
+                'image' => '/images/prodi-teknika.jpeg',
                 'is_published' => true,
             ],
             [
@@ -141,7 +141,7 @@ class DatabaseSeeder extends Seeder
                 'status' => 'upcoming',
                 'description' => 'Pelatihan taktis komando pemadaman kebakaran di ruang tertutup kapal, penggunaan SCBA, sistem CO2 tetap, dan prosedur evakuasi darurat di laut lepas.',
                 'requirements' => 'Wajib telah memiliki sertifikat Basic Safety Training (BST) yang masih berlaku.',
-                'image' => '/images/course-safety.svg',
+                'image' => '/images/diklat-damkar-aff.jpg',
                 'is_published' => true,
             ],
             [
@@ -159,7 +159,7 @@ class DatabaseSeeder extends Seeder
                 'status' => 'completed',
                 'description' => 'Pelayaran pengabdian masyarakat pesisir oleh sivitas akademika UNIMAR yang menggabungkan praktik manajemen muatan kapal, pelayanan kesehatan pesisir, dan edukasi keselamatan nelayan.',
                 'requirements' => 'Telah selesai dilaksanakan pada semester ganjil.',
-                'image' => '/images/course-ship.svg',
+                'image' => '/images/fasilitas-dermaga.jpg',
                 'is_published' => true,
             ],
         ];
@@ -178,7 +178,7 @@ class DatabaseSeeder extends Seeder
                 'head_of_program' => 'Capt. M. Ridwan Syahputra, M.Mar.',
                 'description' => 'Program vokasi kepelautan berstandar internasional IMO STCW yang mencetak perwira dek (Deck Officer) andal dalam navigasi elektronik, olah gerak kapal, hukum maritim, dan penanganan muatan.',
                 'career_prospects' => 'Perwira Navigasi Kapal Niaga Internasional (ANT-III), Marine Inspector, Nahkoda Kapal Penumpang/Kargo, Perwira Pandu Pelabuhan.',
-                'image' => '/images/course-ship.svg',
+                'image' => '/images/prodi-nautika.jpg',
                 'is_active' => true,
             ],
             [
@@ -190,7 +190,7 @@ class DatabaseSeeder extends Seeder
                 'head_of_program' => 'Ir. H. Darmawan Putra, ATT-I, M.T.',
                 'description' => 'Mempelajari pengoperasian, perawatan, dan sistem otomasi mesin penggerak utama kapal, kelistrikan kapal, sistem refrigerasi, dan keselamatan kamar mesin.',
                 'career_prospects' => 'Perwira Mesin Kapal (ATT-III), Chief Engineer Armada Pelayaran, Superintendent Teknik Galangan, Teknisi Lepas Pantai (Offshore).',
-                'image' => '/images/course-simulator.svg',
+                'image' => '/images/prodi-teknika.jpeg',
                 'is_active' => true,
             ],
             [
@@ -202,7 +202,7 @@ class DatabaseSeeder extends Seeder
                 'head_of_program' => 'Dr. Ir. Bagus Prasetyo, S.T., M.Eng.',
                 'description' => 'Fokus pada rancang bangun hidrodinamika kapal, konstruksi lambung kapal baja dan komposit, teknologi pengelasan bawah air, serta manajemen industri galangan kapal modern.',
                 'career_prospects' => 'Naval Architect, Surveyor Biro Klasifikasi (BKI/Lloyd), Project Engineer Galangan Kapal, Konsultan Struktur Bangunan Lepas Pantai.',
-                'image' => '/images/facility-dock.svg',
+                'image' => '/images/prodi-perkapalan.jpg',
                 'is_active' => true,
             ],
             [
@@ -214,7 +214,7 @@ class DatabaseSeeder extends Seeder
                 'head_of_program' => 'Dr. Siti Nurhaliza, S.E., M.Log.',
                 'description' => 'Mengintegrasikan manajemen rantai pasok global, operasional terminal peti kemas digital, kepabeanan ekspor-impor, serta ekonomi transportasi laut kepulauan.',
                 'career_prospects' => 'Manajer Operasional Terminal Peti Kemas, Spesialis Ekspor-Impor & Kepabeanan, Perencana Rantai Pasok Pelayaran, Analis Tol Laut.',
-                'image' => '/images/facility-bridge.svg',
+                'image' => '/images/prodi-pelabuhan.webp',
                 'is_active' => true,
             ],
             [
@@ -226,7 +226,7 @@ class DatabaseSeeder extends Seeder
                 'head_of_program' => 'Dr. Eng. Fajar Bahari, S.Kel., M.T.',
                 'description' => 'Mengkaji dinamika fisik oseanografi, penginderaan jauh satelit kelautan, konservasi ekosistem pesisir, pemetaan hidrografi, dan mitigasi perubahan iklim laut tropis.',
                 'career_prospects' => 'Peneliti Oseanografi, Spesialis Hidrografi & Pemetaan Laut, Konsultan Lingkungan Pesisir (AMDAL), Analis Data Cuaca Maritim.',
-                'image' => '/images/facility-lab.svg',
+                'image' => '/images/prodi-oseanografi.jpg',
                 'is_active' => true,
             ],
         ];
@@ -243,7 +243,7 @@ class DatabaseSeeder extends Seeder
                 'location' => 'Gedung Pusat Simulator Maritim Lt. 3',
                 'capacity' => '20 Taruna / Sesi',
                 'description' => 'Simulator anjungan kapal berpandangan visual 360 derajat yang mereplikasi navigasi kapal kargo, tanker, dan kapal cepat di puluhan pelabuhan internasional.',
-                'image' => '/images/facility-bridge.svg',
+                'image' => '/images/fasilitas-bridge-simulator.jpg',
                 'is_featured' => true,
             ],
             [
@@ -253,7 +253,7 @@ class DatabaseSeeder extends Seeder
                 'location' => 'Dermaga Pendidikan Terpadu UNIMAR',
                 'capacity' => '60 Taruna & 18 Kru Instruktur',
                 'description' => 'Armada kapal latih utama milik UNIMAR sepanjang 52 meter yang dilengkapi radar ARPA ganda, ECDIS modern, laboratorium basah oseanografi, dan akomodasi pelayaran jarak jauh.',
-                'image' => '/images/facility-vessel.svg',
+                'image' => '/images/kapal-latih-nusantara.jpg',
                 'is_featured' => true,
             ],
             [
@@ -263,7 +263,7 @@ class DatabaseSeeder extends Seeder
                 'location' => 'Zona Pesisir Selatan Kampus UNIMAR',
                 'capacity' => '100 Peserta Diklat',
                 'description' => 'Fasilitas sandar kapal latih sekaligus pusat pelatihan peluncuran sekoci penyelamat (davits lifeboat), liferaft, dan latihan bertahan hidup di laut.',
-                'image' => '/images/facility-dock.svg',
+                'image' => '/images/fasilitas-dermaga.jpg',
                 'is_featured' => true,
             ],
             [
@@ -273,7 +273,7 @@ class DatabaseSeeder extends Seeder
                 'location' => 'Gedung Riset Kelautan Lt. 1–2',
                 'capacity' => '40 Peneliti & Mahasiswa',
                 'description' => 'Dilengkapi tangki uji tarik model lambung kapal (towing tank), instrumen CTD, multibeam sonar, serta stasiun pemantau pasang surut dan cuaca maritim real-time.',
-                'image' => '/images/facility-lab.svg',
+                'image' => '/images/fasilitas-lab-hidro.jpg',
                 'is_featured' => true,
             ],
         ];
@@ -290,7 +290,7 @@ class DatabaseSeeder extends Seeder
                 'category' => 'kemaritiman',
                 'excerpt' => 'Sebanyak 40 taruna Nautika dan Teknika memulai pelayaran praktik navigasi samudra melintasi alur pelayaran ALKI II selama 14 hari.',
                 'content' => "Universitas Maritim Nusantara (UNIMAR) secara resmi melepas keberangkatan Kapal Latih KN Nusantara Jaya dari Dermaga Pendidikan Terpadu.\n\nPelayaran ini bertujuan mengasah kecakapan praktis taruna dalam bernavigasi astronomi, manajemen kamar mesin, serta komunikasi radio maritim GMDSS di jalur pelayaran niaga aktif.\n\nRektor UNIMAR menegaskan bahwa pengalaman berlayar langsung di laut lepas merupakan keunggulan utama lulusan UNIMAR dalam menjawab kebutuhan industri pelayaran nasional dan global.",
-                'thumbnail' => '/images/course-ship.svg',
+                'thumbnail' => '/images/kapal-latih-nusantara.jpg',
                 'is_published' => true,
                 'published_at' => now()->subDays(2),
             ],
@@ -301,7 +301,7 @@ class DatabaseSeeder extends Seeder
                 'category' => 'akademik',
                 'excerpt' => 'Pembaruan sistem simulator memungkinkan simulasi gelombang badai tropis dan manuver sandar kapal peti kemas generasi terbaru.',
                 'content' => "Pusat Simulator Maritim UNIMAR kini dilengkapi modul pemodelan cuaca dinamis yang terkalibrasi dengan karakteristik perairan kepulauan Indonesia.\n\nFasilitas ini tidak hanya digunakan pada perkuliahan reguler D3 Nautika, tetapi juga terbuka bagi program pelatihan penyegaran perwira pelayaran mitra industri.",
-                'thumbnail' => '/images/facility-bridge.svg',
+                'thumbnail' => '/images/fasilitas-bridge-simulator.jpg',
                 'is_published' => true,
                 'published_at' => now()->subDays(5),
             ],
@@ -312,7 +312,7 @@ class DatabaseSeeder extends Seeder
                 'category' => 'kemahasiswaan',
                 'excerpt' => 'Inovasi lambung katamaran bertenaga hibrida surya-diesel karya mahasiswa UNIMAR berhasil menyabet penghargaan terbaik tingkat nasional.',
                 'content' => "Tim mahasiswa Program Studi S1 Teknik Perkapalan & Rekayasa Maritim UNIMAR berhasil meraih Juara 1 Kompetisi Inovasi Kapal Nasional.\n\nDesain kapal patroli pesisir tersebut mengoptimalkan efisiensi hidrodinamika sehingga mampu menekan konsumsi bahan bakar hingga 28 persen pada kecepatan jelajah.",
-                'thumbnail' => '/images/facility-dock.svg',
+                'thumbnail' => '/images/berita-juara-kapal.jpg',
                 'is_published' => true,
                 'published_at' => now()->subDays(9),
             ],
@@ -323,7 +323,7 @@ class DatabaseSeeder extends Seeder
                 'category' => 'riset',
                 'excerpt' => 'Data multibeam echosounder dari KM Samudra Bakti membantu pemutakhiran keselamatan navigasi kapal niaga di perairan dangkal.',
                 'content' => "Tim peneliti Ilmu Kelautan & Oseanografi Terapan UNIMAR merampungkan pengolahan data survei hidrografi seluas 420 kilometer persegi.\n\nHasil riset ini diserahkan kepada otoritas kenavigasian sebagai kontribusi nyata kampus bagi keselamatan pelayaran nasional.",
-                'thumbnail' => '/images/facility-lab.svg',
+                'thumbnail' => '/images/kapal-riset-samudra.jpg',
                 'is_published' => true,
                 'published_at' => now()->subDays(14),
             ],

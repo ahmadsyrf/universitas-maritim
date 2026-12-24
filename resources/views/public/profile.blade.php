@@ -17,7 +17,12 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
             <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-10 shadow-sm grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
                 <div class="lg:col-span-4">
-                    <img src="/images/rector.svg" alt="Rektor UNIMAR" class="w-64 mx-auto rounded-2xl shadow-md">
+                    <div class="w-64 mx-auto rounded-2xl overflow-hidden shadow-md bg-[#0a2540] border border-slate-200">
+                        <img src="/images/rector-portrait.jpg" alt="Rektor UNIMAR" class="w-full h-72 object-cover object-top">
+                        <div class="p-3 text-center text-white text-xs font-bold border-t border-amber-500/40">
+                            Prof. Dr. Ir. H. Samudra Wijaya, M.Mar.E.
+                        </div>
+                    </div>
                 </div>
                 <div class="lg:col-span-8 space-y-4">
                     <h2 class="font-display font-bold text-2xl text-[#0a2540]">Sejarah &amp; Jati Diri Kampus Pesisir</h2>

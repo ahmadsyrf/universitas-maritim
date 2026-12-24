@@ -7,14 +7,13 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="/images/logo-unimar.png">
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
 <body class="min-h-screen bg-gradient-to-br from-[#000f22] via-[#0a2540] to-[#00476e] flex items-center justify-center p-4 font-sans antialiased">
     <div class="w-full max-w-md bg-white rounded-2xl shadow-2xl border border-slate-200 overflow-hidden">
         <div class="bg-[#0a2540] p-6 text-center text-white border-b-4 border-amber-500">
-            <div class="w-12 h-12 rounded-xl bg-sky-600 mx-auto flex items-center justify-center font-display font-extrabold text-xl mb-3">
-                U
-            </div>
+            <img src="/images/logo-unimar.png" alt="Lambang UNIMAR" class="w-16 h-16 rounded-2xl object-cover mx-auto mb-3 border border-amber-400/50 shadow-lg bg-[#071b30]">
             <h1 class="font-display font-extrabold text-xl">Portal CMS UNIMAR</h1>
             <p class="text-xs text-sky-200 mt-1">Universitas Maritim Nusantara — Sistem Informasi &amp; Pelatihan Bahari</p>
         </div>

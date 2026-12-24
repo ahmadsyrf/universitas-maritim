@@ -7,6 +7,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="/images/logo-unimar.png">
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
 <body class="min-h-screen bg-slate-100 text-slate-900 font-sans antialiased" x-data="{ sidebarOpen: false }">
@@ -19,7 +20,7 @@
                class="fixed lg:static inset-y-0 left-0 z-40 w-64 bg-[#0a2540] text-white flex flex-col justify-between transition-transform duration-200 shrink-0">
             <div>
                 <div class="p-5 border-b border-white/10 flex items-center gap-3">
-                    <div class="w-10 h-10 rounded-xl bg-sky-600 flex items-center justify-center font-display font-extrabold text-lg">U</div>
+                    <img src="/images/logo-unimar.png" alt="Lambang UNIMAR" class="w-11 h-11 rounded-xl object-cover border border-amber-400/50 bg-[#071b30] shrink-0">
                     <div>
                         <div class="font-display font-bold text-base leading-tight">UNIMAR Admin</div>
                         <span class="inline-block mt-0.5 px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider {{ auth()->user()->isAdmin() ? 'bg-amber-500 text-[#0a2540]' : 'bg-sky-700 text-white' }}">
