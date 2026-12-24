@@ -6,6 +6,8 @@
 - **Kelas**: TI3e-Axioo
 - **Program Studi**: D3 Teknik Informatika — Politeknik Negeri Banjarmasin
 - **Modul Khusus**: Pelatihan Bahari dan Jadwal Kapal Latih (`maritime_courses`)
+- **URL Produksi (Vercel)**: https://universitas-maritim-tau.vercel.app
+- **Repositori GitHub**: https://github.com/ahmadsyrf/universitas-maritim
 
 ---
 
